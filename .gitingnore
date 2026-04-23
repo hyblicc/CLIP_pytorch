@@ -1,0 +1,13 @@
+datasets/
+
+*.pth
+*.bin
+*.pt
+
+__pycache__/
+*.pyc
+
+.idea/
+.vscode/
+
+.env
