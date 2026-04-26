@@ -1,8 +1,8 @@
 import torch
 from PIL import Image
 from torchvision import transforms
-from encoder import VisionEncoder, TextEncoder, MyCLIP
-from data import tokenizer
+from src.encoder import VisionEncoder, TextEncoder, MyCLIP
+from src.data import tokenizer
 import os
 
 # 1. 加载模型

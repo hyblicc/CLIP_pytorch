@@ -1,0 +1,18 @@
+# datasets and downloaded/large models
+datasets/
+distilbert_local/
+*.pth
+*.pt
+*.bin
+*.ckpt
+
+# python
+__pycache__/
+*.pyc
+
+# editors / IDEs
+.idea/
+.vscode/
+
+# environment files
+.env
